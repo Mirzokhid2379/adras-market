@@ -1,0 +1,9 @@
+# Netlify'ni GitHub'ga ulaganda ishlatiladi. Faqat frontend (client papka) quriladi;
+# backend Render'da turadi, /api yo'naltirishi client/public/_redirects da.
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

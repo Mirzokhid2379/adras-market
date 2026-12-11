@@ -1,0 +1,25 @@
+# Render.com bepul tarif uchun. Bitta servis: backend frontendni ham beradi.
+services:
+  - type: web
+    name: adras-market
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: NOTIFY_LANG
+        value: uz
+      # Netlify orqali ulansa (Netlify -> Render) proxy soni 2 bo'ladi
+      - key: TRUST_PROXY
+        value: "2"

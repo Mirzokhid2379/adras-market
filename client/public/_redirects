@@ -1,0 +1,7 @@
+# Netlify: /api so'rovlarini Render'dagi backend'ga o'tkazadi (cookie'lar ishlashi uchun
+# brauzer uchun hammasi bitta domen bo'lib ko'rinadi).
+# MUHIM: pastdagi manzilni o'zingizning Render URL'ingizga almashtiring.
+/api/*  https://adras-market.onrender.com/api/:splat  200
+
+# React Router: qolgan hamma yo'llar index.html ga
+/*      /index.html   200
